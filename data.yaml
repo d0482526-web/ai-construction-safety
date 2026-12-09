@@ -1,0 +1,14 @@
+train: train/images
+val: valid/images
+
+nc: 8
+
+names:
+  0: helmet
+  1: no-helmet
+  2: vest
+  3: no-vest
+  4: goggles
+  5: no-goggles
+  6: gloves
+  7: no-gloves
